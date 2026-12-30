@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#240a4f"><meta name="description" content="Notre Renaissance — maquette interactive de PWA, un parcours à ton rythme."><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icon-192.png"><title>Notre Renaissance · Prototype PWA</title><link rel="stylesheet" href="./style.css"></head>
+<body>
+<div class="ambient" aria-hidden="true"><span>✦</span><span>✧</span><span>✦</span><span>✧</span></div>
+<div class="app-shell">
+  <header class="topbar"><button class="circle" id="menuButton" aria-label="Ouvrir le menu">☰</button><div class="brand-top"><span class="brand-icon">🦋</span><span>Notre Renaissance</span></div><button class="circle" id="privacyButton" aria-label="Mode discret" title="Mode discret">◉</button></header>
+  <main id="view" tabindex="-1"></main>
+  <nav class="bottom-nav" aria-label="Navigation principale">
+    <button class="nav-link active" data-page="accueil"><span>⌂</span>Accueil</button><button class="nav-link" data-page="parcours"><span>▤</span>Parcours</button><button class="nav-link" data-page="traitements"><span>✚</span>Traitements</button><button class="nav-link" data-page="rappels"><span>◷</span>Rappels</button><button class="nav-link" data-page="ressources"><span>♡</span>Ressources</button>
+  </nav>
+</div>
+<div class="drawer-overlay" id="overlay" hidden></div><aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true"><div class="drawer-top"><strong>🦋 Notre Renaissance</strong><button class="circle" id="closeDrawer" aria-label="Fermer">×</button></div><p>Chaque parcours mérite son envol.</p><div id="drawerLinks"></div><small>Prototype visuel · aucune donnée médicale réelle</small></aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="./app.js" defer></script>
+</body></html>
