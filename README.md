@@ -39,3 +39,17 @@ Déployer le dossier sur un site HTTPS (par exemple un hébergement statique), p
 ## Suite recommandée
 
 Tester la charte sur les téléphones réels, fiabiliser la navigation et l'accessibilité, intégrer les animations et l'identité sonore, puis spécifier les usages médicaux et l'architecture sécurisée avant toute collecte de données de santé.
+
+
+## V0.2 — animations visuelles
+- Portail lumineux animé et rayonnement subtil
+- Phénix flottant doucement et papillons décoratifs en mouvement
+- Livre d’accueil s’ouvrant au chargement
+- Drapeaux ondulants, transitions de chapitres et lueurs sur les cartes
+- Respect de `prefers-reduced-motion` et option **Réduire les animations** dans Paramètres
+- Cache PWA versionné `v0.2.0` pour remplacer l’ancienne interface
+
+**Attention :** prototype visuel uniquement. Aucun système fiable de rappel médical ou de données de santé réelles.
+
+### Mise à jour GitHub depuis un téléphone
+Décompresser l’archive, ouvrir le dossier `notre-renaissance-pwa`, puis remplacer `index.html`, `app.js`, `style.css`, `manifest.webmanifest`, `sw.js` et les fichiers du dossier `assets` dans le dépôt GitHub. Vérifier la publication Pages, puis fermer et rouvrir l’application installée. Les changements de service worker peuvent nécessiter une actualisation supplémentaire.
