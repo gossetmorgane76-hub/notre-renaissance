@@ -71,3 +71,8 @@ body.no-motion .book-cover{display:none}
 @media (prefers-reduced-motion:reduce){.portal-doors i,.portal-light,.magical-dust i,.book-page,.flag-wave::before,.page-turn-in,.page-turn-out{animation:none!important;transition:none!important;transform:none!important}.portal-doors,.book-page,.book-cover{display:none!important}.magical-dust{display:none!important}}
 body.no-motion .portal-doors,body.no-motion .book-page,body.no-motion .book-cover,body.no-motion .magical-dust{display:none!important}
 body.no-motion .portal-light,body.no-motion .flag-wave::before,body.no-motion .page-turn-in,body.no-motion .page-turn-out{animation:none!important;transition:none!important;transform:none!important}
+
+/* V0.4 — formulaires et listes de démonstration */
+.entry{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #e8abef44}.entry:last-child{border:0}.entry small{display:block;color:var(--muted);font-size:13px;margin-top:5px;line-height:1.4}.entry strong{overflow-wrap:anywhere}.mini-btn{padding:7px 12px;font-size:12px;min-height:40px;flex-shrink:0}.field input:focus,.field select:focus{box-shadow:0 0 0 3px #8cd8ff55}form .btn{margin-top:8px}.bottom-nav{gap:1px}.nav-link{min-width:0;flex:1}
+
+textarea {display:block;width:100%;border-radius:12px;padding:12px;background:#251744;color:#fff;border:1px solid #aa7bd1;font:inherit;resize:vertical;}

@@ -1,7 +1,7 @@
 {
   "name": "Notre Renaissance",
   "short_name": "Renaissance",
-  "description": "Notre Renaissance — prototype visuel animé V0.3, installation PWA",
+  "description": "Notre Renaissance V1.0 bêta — démonstration locale, aucune donnée médicale réelle",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
